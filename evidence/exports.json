@@ -1,0 +1,17 @@
+{
+  "Challenge": {
+    "bytes": 284085250,
+    "sha256": "5c102fe83677bbb9fa569bc64b2e8cb1381ebb4194a75a423d5f30547a2c2660",
+    "source_sha256": "4ed65640d578ae16ae83a493a1c8ca5dd0cc1c49f28f6fcde483d157eaf8bcaa"
+  },
+  "Solution": {
+    "bytes": 575396757,
+    "sha256": "51e41ea2a2d18b3a12566f9c4fd949eb1c072909cac6dab833434e9857fbb6fb",
+    "source_sha256": "98e97ae0c041f91c91a5f0f3c175b991f71f9ef8920968fc191ab07f488f447a"
+  },
+  "Mismatch": {
+    "bytes": 284085270,
+    "sha256": "0655293f97c7815e4da4dbd4bbb5112ab7e1bea777b1df630143f716a7cd561d",
+    "source_sha256": "2c88e5252d6454dad19fd67b9d7d8ab17b4cc8ba514960fcaeddb03dfe451c78"
+  }
+}
